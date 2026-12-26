@@ -1,0 +1,124 @@
+{
+  "_README": "미리 알 수 있는 인물 화제 달력. 뉴스로 확인한 것만, source(URL) 없이는 넣지 않는다. kind: 결과(이미 일어남) | 예정. people[].wiki는 위키백과 문서 제목(동명이인이면 필수). 지난 일정은 지우지 말고 둔다 — hunt.mjs가 날짜로 거른다(3일 전 ~ 14일 뒤).",
+  "events": [
+    {
+      "date": "2026-09-27",
+      "kind": "결과",
+      "title": "아시안게임 야구 금메달 — 결승 한국 3:1 일본, 5회 연속 우승",
+      "people": [
+        { "name": "곽빈", "role": "결승 선발 6⅓이닝 1실점" },
+        { "name": "김도영", "wiki": "김도영 (2003년)", "role": "8회 적시타" },
+        { "name": "문보경", "role": "8회 적시타" },
+        { "name": "류지현", "role": "감독" }
+      ],
+      "source": "https://www.seoul.co.kr/news/sport/Asiangame2026-aichi-nagoya/2026/09/27/20260927500097"
+    },
+    {
+      "date": "2026-09-30",
+      "kind": "예정",
+      "title": "아시안게임 롤(LoL) 조별리그 B조 — 한국 출전",
+      "people": [],
+      "source": "https://sports.khan.co.kr/article/202609271215003"
+    },
+    {
+      "date": "2026-10-02",
+      "time": "12:00",
+      "kind": "예정",
+      "title": "아시안게임 롤(LoL) 결승 (5전 3선승) — 한국이 올라가면",
+      "people": [
+        { "name": "페이커", "role": "미드 · 본명 이상혁" },
+        { "name": "제우스", "wiki": "제우스 (프로게이머)", "role": "탑 · 본명 최우제" },
+        { "name": "캐니언", "wiki": "캐니언 (프로게이머)", "role": "정글 · 본명 김건부" },
+        { "name": "제카", "wiki": "제카 (프로게이머)", "role": "미드 · 본명 김건우" },
+        { "name": "구마유시", "role": "원딜 · 본명 이민형" },
+        { "name": "케리아", "role": "서포터 · 본명 류민석" },
+        { "name": "강동훈", "wiki": "강동훈 (e스포츠인)", "role": "감독" }
+      ],
+      "source": "https://www.wikitree.co.kr/articles/1161424"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "18:00",
+      "kind": "예정",
+      "title": "아시안게임 폐막",
+      "people": [],
+      "source": "https://ko.wikipedia.org/wiki/2026%EB%85%84_%EC%95%84%EC%8B%9C%EC%95%88_%EA%B2%8C%EC%9E%84"
+    },
+    {
+      "date": "2026-10-02",
+      "kind": "결과",
+      "title": "아시안게임 롤(LoL) 금메달 — 결승 한국 3:0 대만, 2연패·무실세트 (캐니언·제카·구마유시 병역 혜택)",
+      "people": [
+        { "name": "제우스", "wiki": "제우스 (프로게이머)", "role": "탑 · 한화생명 · AG 금 2개째" },
+        { "name": "캐니언", "wiki": "캐니언 (프로게이머)", "role": "정글 · 젠지" },
+        { "name": "제카", "wiki": "제카 (프로게이머)", "role": "미드 · 한화생명 · 결승 선발(페이커 벤치)" },
+        { "name": "구마유시", "role": "원딜 · 한화생명" },
+        { "name": "케리아", "role": "서포터 · T1" },
+        { "name": "페이커", "role": "미드 · T1 · 결승 벤치" }
+      ],
+      "source": "https://inews24.com/view/2011498"
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "결과",
+      "title": "KT 위즈 정규시즌 1위 확정 — 5년 만·창단 2번째, 한국시리즈 직행",
+      "people": [
+        { "name": "박영현", "role": "마무리 · 10/11 생일 · AG 금" },
+        { "name": "안현민", "role": "중심타자" }
+      ],
+      "source": "https://v.daum.net/v/20261006113114558"
+    },
+    {
+      "date": "2026-10-06",
+      "kind": "결과",
+      "title": "축구 A매치 우즈베키스탄 2:0 — 손흥민 59호(한국 남자 최다 골), 오세훈 헤더 쐐기골",
+      "people": [
+        { "name": "오세훈", "wiki": "오세훈 (축구 선수)", "role": "후반 15분 헤더 · ⚠️서울시장 동명이인" }
+      ],
+      "source": "https://www.yna.co.kr/amp/view/AKR20261006198151007"
+    },
+    {
+      "date": "2026-10-07",
+      "kind": "결과",
+      "title": "KT 최원준 KBO 단일 시즌 최다 안타 신기록 (203안타 → 10/9 기준 204안타, 레이예스 203과 안타왕 경쟁 중)",
+      "people": [
+        { "name": "최원준", "wiki": "최원준 (1997년)", "role": "KT 외야수 · KBO에 동명이인 4명" }
+      ],
+      "source": "https://www.joongang.co.kr/article/25468388"
+    },
+    {
+      "date": "2026-10-16",
+      "kind": "예정",
+      "title": "롤드컵(월즈) 2026 플레이-인 개막 — LA (LCK 팀은 없음)",
+      "people": [],
+      "source": "https://www.xportsnews.com/article/2204370"
+    },
+    {
+      "date": "2026-10-24",
+      "kind": "예정",
+      "title": "롤드컵 스위스 스테이지 — LCK 4팀(젠지·한화생명·T1·DK) 합류, 텍사스 앨런 (8강 11/4~7 · 4강 11/8~9 · 결승 11/15 04:00)",
+      "people": [
+        { "name": "쵸비", "role": "젠지 미드 · LCK 우승" },
+        { "name": "캐니언", "wiki": "캐니언 (프로게이머)", "role": "젠지 정글" },
+        { "name": "제우스", "wiki": "제우스 (프로게이머)", "role": "한화생명 탑 · MSI 파이널 MVP" },
+        { "name": "제카", "wiki": "제카 (프로게이머)", "role": "한화생명 미드" },
+        { "name": "오너", "wiki": "오너 (프로게이머)", "role": "T1 정글 · 4연패 도전" }
+      ],
+      "source": "https://www.xportsnews.com/article/2204370"
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "예정",
+      "title": "2027학년도 수능 — 수험생·부모·친척이 한꺼번에 움직인다",
+      "people": [],
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156646031"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "예정",
+      "title": "수능 성적 통지",
+      "people": [],
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156646031"
+    }
+  ]
+}
